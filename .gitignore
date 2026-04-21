@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Too large for GitHub)
+data/historical_data.csv
+data/fear_greed_index.csv
+
+# Environments
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
